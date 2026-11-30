@@ -225,6 +225,7 @@ footer a:hover {
   background-color: #f8fafc;
   border: 1px solid var(--border);
   border-radius: 10px;
+  margin-bottom: 1rem;
 }
 
 .project-card h4 {
