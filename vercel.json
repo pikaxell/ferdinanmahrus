@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/tugas-8/(.*)", "destination": "/tugas-8/index.html" }
+  ]
+}
